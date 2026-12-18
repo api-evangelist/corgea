@@ -72,15 +72,96 @@ Corgea is an application security platform that finds, triages, and fixes vulner
 
 Everything profiled for Corgea is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/corgea/](https://apis.io/providers/corgea/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Corgea API](https://apis.io/apis/corgea/corgea-api/) — Corgea API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-18); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Corgea API Rules](https://apis.io/rules/corgea/corgea-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Corgea Domain Security](https://apis.io/security/corgea/corgea-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Corgea Plans Pricing](https://apis.io/plans/corgea/corgea-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.corgea.com/)
+- [Documentation](https://docs.corgea.app/)
+- [Pricing](https://corgea.com/pricing)
+- [Blog](https://corgea.com/blog)
+- [Trust centre](https://corgea.com/trust-center)
+- [GitHub](https://github.com/Corgea)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/corgea/](https://apis.io/providers/corgea/).
+**Kin Score 37.4** — thin · rubric 0.42.1 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 38.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 20.9 |
+| Access clarity | 37.9 |
+
+**Agent readiness 24.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 9.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/corgea/](https://apis.io/providers/corgea/).
 
 ## How this profile is made
 
